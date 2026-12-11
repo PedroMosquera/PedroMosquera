@@ -24,8 +24,6 @@ It's a terminal UI written in Go. No keys, no shell. The web version at [pedromo
 
 [mac-telemetry-audit](https://github.com/PedroMosquera/mac-telemetry-audit) is a read-only Bash script that lists what is monitoring or phoning home from your Mac: launch agents, MDM profiles, EDR and network extensions, browser telemetry settings.
 
-[promptgate](https://github.com/PedroMosquera/promptgate) is a hands-on interview exercise. A Go LLM gateway, a Python scoring service and a React console all read the same set of agent session traces. The model is mocked, so it runs offline with no API key.
-
 [brainbridge](https://github.com/PedroMosquera/brainbridge) sets up an Obsidian vault or a plain markdown folder as shared notes for Claude Code, OpenCode and Cursor, and wires each tool to it.
 
 ## Elsewhere
